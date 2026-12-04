@@ -1,0 +1,413 @@
+/* ===== VARIABLES ===== */
+:root {
+    --marron: #5b3a22;
+    --marron-oscuro: #4a2e1a;
+    --beige: #f3e0c0;
+    --crema: #fdf6ea;
+    --crema-oscuro: #f6e2c2;
+    --amarillo: #e0a526;
+    --texto: #2b1d12;
+    --blanco: #ffffff;
+}
+
+/* ===== BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Baloo 2", sans-serif;
+    color: var(--texto);
+    background: linear-gradient(to bottom, var(--crema) 40%, var(--crema-oscuro));
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.titulo-seccion {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+/* ===== CABECERA ===== */
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: var(--crema-oscuro);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--marron);
+}
+
+.logo-icono {
+    position: relative;
+    font-size: 2.6rem;
+}
+
+.logo-icono .fa-paw {
+    position: absolute;
+    left: 50%;
+    top: 58%;
+    transform: translate(-50%, -50%);
+    font-size: 1rem;
+    color: var(--crema-oscuro);
+}
+
+.logo-texto {
+    font-family: "Great Vibes", cursive;
+    font-size: 3rem;
+    color: var(--texto);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu-boton {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 16px;
+    border-radius: 20px;
+    background-color: var(--marron);
+    color: var(--blanco);
+    font-size: 0.8rem;
+}
+
+.menu-boton:hover {
+    background-color: var(--marron-oscuro);
+}
+
+.idioma {
+    border: none;
+    background: none;
+    font-size: 2rem;
+    color: var(--marron);
+    cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+    position: relative;
+    padding: 30px 50px 0;
+    min-height: 560px;
+    /* La imagen se funde con el crema de abajo */
+    background:
+        linear-gradient(to bottom, transparent 55%, var(--crema) 90%),
+        url("img/hotel.jpg") center / cover no-repeat,
+        #b9c9d6;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.titulo-servicios {
+    margin: 30px 0 20px;
+}
+
+/* ===== FORMULARIO DE RESERVA ===== */
+.reserva {
+    width: 360px;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(4px);
+}
+
+.reserva h2 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.fechas {
+    display: flex;
+    gap: 10px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-bottom: 12px;
+    border: none;
+}
+
+.campo label,
+.campo legend {
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-bottom: 3px;
+}
+
+.campo input,
+.campo select {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 15px;
+    font-family: inherit;
+    background-color: var(--blanco);
+}
+
+/* Paquetes: radios ocultos y labels como botones */
+.paquetes-opciones {
+    display: flex;
+    gap: 10px;
+}
+
+.paquetes-opciones input {
+    display: none;
+}
+
+.paquetes-opciones label {
+    flex: 1;
+    padding: 5px;
+    border-radius: 15px;
+    background-color: var(--blanco);
+    text-align: center;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+.paquetes-opciones input:checked+label {
+    background-color: var(--amarillo);
+    font-weight: 600;
+}
+
+.boton-reservar {
+    width: 100%;
+    padding: 5px;
+    border: none;
+    border-radius: 15px;
+    background-color: var(--marron);
+    color: var(--blanco);
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.boton-reservar:hover {
+    background-color: var(--marron-oscuro);
+}
+
+/* ===== SERVICIOS ===== */
+.servicios {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 20px 70px;
+}
+
+.flecha {
+    border: none;
+    background: none;
+    font-size: 1.6rem;
+    color: #555;
+    cursor: pointer;
+}
+
+.tarjetas {
+    display: flex;
+    gap: 50px;
+}
+
+.tarjeta {
+    width: 220px;
+    padding: 15px 20px;
+    border-radius: 12px;
+    background-color: var(--beige);
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta h3 {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background-color: #d9c4a3;
+}
+
+.tarjeta p {
+    font-size: 0.75rem;
+}
+
+/* ===== POR QUÉ ELEGIRNOS ===== */
+.elegirnos {
+    padding-bottom: 50px;
+}
+
+.ventajas {
+    list-style: none;
+}
+
+.ventaja {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.ventaja-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--marron);
+    color: var(--blanco);
+    font-size: 1.4rem;
+}
+
+.ventaja h3 {
+    font-size: 1.1rem;
+    line-height: 1.2;
+}
+
+.ventaja p {
+    font-size: 0.85rem;
+}
+
+/* ===== PREGUNTAS FRECUENTES ===== */
+.faq {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.faq-texto {
+    max-width: 480px;
+}
+
+.faq .titulo-seccion {
+    margin-bottom: 15px;
+}
+
+.pregunta {
+    margin-bottom: 20px;
+}
+
+.pregunta h3 {
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+}
+
+.pregunta p {
+    font-size: 0.75rem;
+}
+
+.faq-imagen {
+    width: 330px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 12px;
+    background-color: #6b7f3a;
+}
+
+/* ===== PIE ===== */
+.pie {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 30px 15px;
+    background-color: var(--marron);
+    color: var(--blanco);
+}
+
+.pie-columna {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 0.7rem;
+}
+
+.pie-columna h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.pie-columna a:hover {
+    text-decoration: underline;
+}
+
+.redes {
+    align-items: flex-start;
+}
+
+.redes h4 {
+    align-self: center;
+}
+
+.redes i {
+    width: 14px;
+}
+
+/* ===== RESPONSIVE BÁSICO ===== */
+@media (max-width: 900px) {
+
+    .cabecera,
+    .faq,
+    .pie {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    .reserva {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .tarjetas {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .flecha {
+        display: none;
+    }
+}
