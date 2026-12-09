@@ -39,79 +39,83 @@
     <main>
         <!-- ===== HERO + RESERVA ===== -->
         <section class="hero">
-            <form class="reserva" action="#" method="post">
-                <h2>¡Reserva su próxima estancia!</h2>
+            <div class="contenedor">
+                <form class="reserva" action="#" method="post">
+                    <h2>¡Reserva su próxima estancia!</h2>
 
-                <div class="fechas">
+                    <div class="fechas">
+                        <div class="campo">
+                            <label for="inicio">Inicio:</label>
+                            <input type="date" id="inicio" name="inicio">
+                        </div>
+                        <div class="campo">
+                            <label for="fin">Fin:</label>
+                            <input type="date" id="fin" name="fin">
+                        </div>
+                    </div>
+
                     <div class="campo">
-                        <label for="inicio">Inicio:</label>
-                        <input type="date" id="inicio" name="inicio">
+                        <label for="mascotas">Número de mascotas:</label>
+                        <select id="mascotas" name="mascotas">
+                            <option value="" selected disabled></option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4 o más</option>
+                        </select>
                     </div>
-                    <div class="campo">
-                        <label for="fin">Fin:</label>
-                        <input type="date" id="fin" name="fin">
-                    </div>
-                </div>
 
-                <div class="campo">
-                    <label for="mascotas">Número de mascotas:</label>
-                    <select id="mascotas" name="mascotas">
-                        <option value="" selected disabled></option>
-                        <option value="1">1</option>
-                        <option value="2">2</option>
-                        <option value="3">3</option>
-                        <option value="4">4 o más</option>
-                    </select>
-                </div>
+                    <fieldset class="campo paquetes">
+                        <legend>Elige tu paquete:</legend>
+                        <div class="paquetes-opciones">
+                            <input type="radio" id="basico" name="paquete" value="basico">
+                            <label for="basico">Básico</label>
 
-                <fieldset class="campo paquetes">
-                    <legend>Elige tu paquete:</legend>
-                    <div class="paquetes-opciones">
-                        <input type="radio" id="basico" name="paquete" value="basico">
-                        <label for="basico">Básico</label>
+                            <input type="radio" id="medio" name="paquete" value="medio">
+                            <label for="medio">Medio</label>
 
-                        <input type="radio" id="medio" name="paquete" value="medio">
-                        <label for="medio">Medio</label>
+                            <input type="radio" id="premium" name="paquete" value="premium" checked>
+                            <label for="premium">Premium</label>
+                        </div>
+                    </fieldset>
 
-                        <input type="radio" id="premium" name="paquete" value="premium" checked>
-                        <label for="premium">Premium</label>
-                    </div>
-                </fieldset>
-
-                <button type="submit" class="boton-reservar">RESERVAR</button>
-            </form>
-
-            <h2 class="titulo-seccion titulo-servicios" id="servicios">Nuestros servicios</h2>
+                    <button type="submit" class="boton-reservar">RESERVAR</button>
+                </form>
+            </div>
         </section>
 
         <!-- ===== SERVICIOS ===== -->
-        <section class="servicios">
-            <button class="flecha" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+        <section class="contenedor servicios" id="servicios">
+            <h2 class="titulo-seccion titulo-servicios">Nuestros servicios</h2>
 
-            <div class="tarjetas">
-                <article class="tarjeta">
-                    <h3>Baño</h3>
-                    <img src="img/bano.jpg" alt="Perro recibiendo un baño con espuma">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer imperdiet ipsum quis rutrum
-                        vehicula. Vivamus imperdiet,.</p>
-                </article>
+            <div class="servicios-carrusel">
+                <button class="flecha" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
 
-                <article class="tarjeta">
-                    <h3>Peluquería</h3>
-                    <img src="img/peluqueria.jpg" alt="Caniche en la peluquería">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer imperdiet ipsum quis rutrum
-                        vehicula. Vivamus imperdiet,.</p>
-                </article>
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <h3>Baño</h3>
+                        <img src="img/bano.jpg" alt="Perro recibiendo un baño con espuma">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer imperdiet ipsum quis rutrum
+                            vehicula. Vivamus imperdiet,.</p>
+                    </article>
 
-                <article class="tarjeta">
-                    <h3>Paseos</h3>
-                    <img src="img/paseos.jpg" alt="Perro paseando con su cuidador">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer imperdiet ipsum quis rutrum
-                        vehicula. Vivamus imperdiet,.</p>
-                </article>
+                    <article class="tarjeta">
+                        <h3>Peluquería</h3>
+                        <img src="img/peluqueria.jpg" alt="Caniche en la peluquería">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer imperdiet ipsum quis rutrum
+                            vehicula. Vivamus imperdiet,.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <h3>Paseos</h3>
+                        <img src="img/paseos.jpg" alt="Perro paseando con su cuidador">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer imperdiet ipsum quis rutrum
+                            vehicula. Vivamus imperdiet,.</p>
+                    </article>
+                </div>
+
+                <button class="flecha" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
             </div>
-
-            <button class="flecha" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
         </section>
 
         <!-- ===== POR QUÉ ELEGIRNOS ===== -->
