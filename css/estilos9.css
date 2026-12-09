@@ -52,23 +52,27 @@ a {
 
 /* ===== CABECERA ===== */
 .cabecera {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 30px;
+    padding: 8px 30px;
     background-color: var(--crema-oscuro);
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 14px;
     color: var(--marron);
 }
 
 .logo-icono {
     position: relative;
-    font-size: 2.6rem;
+    font-size: 2.2rem;
+    line-height: 1;
 }
 
 .logo-icono .fa-paw {
@@ -76,13 +80,14 @@ a {
     left: 50%;
     top: 58%;
     transform: translate(-50%, -50%);
-    font-size: 1rem;
+    font-size: 0.85rem;
     color: var(--crema-oscuro);
 }
 
 .logo-texto {
     font-family: "Great Vibes", cursive;
-    font-size: 3rem;
+    font-size: 2.5rem;
+    line-height: 1.1;
     color: var(--texto);
 }
 
@@ -110,7 +115,8 @@ a {
 .idioma {
     border: none;
     background: none;
-    font-size: 2rem;
+    font-size: 1.75rem;
+    line-height: 1;
     color: var(--marron);
     cursor: pointer;
 }
