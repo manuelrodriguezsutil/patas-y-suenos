@@ -1,351 +1,305 @@
-
 <!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Patas y Sueños</title>
 
     <!-- Fuentes -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Iconos -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/estilos9.css">
-</head>
+    <link rel="stylesheet" href="css/estilos9.css" />
+  </head>
 
-<body>
-
+  <body>
     <!-- CABECERA -->
     <header class="cabecera">
+      <a href="#" class="logo">
+        <span class="logo-icono">
+          <i class="fa-solid fa-house"></i>
+          <i class="fa-solid fa-paw"></i>
+        </span>
 
-        <a href="#" class="logo">
-            <span class="logo-icono">
-                <i class="fa-solid fa-house"></i>
-                <i class="fa-solid fa-paw"></i>
-            </span>
+        <span class="logo-texto">Patas y Sueños</span>
+      </a>
 
-            <span class="logo-texto">Patas y Sueños</span>
+      <nav class="menu">
+        <a href="#" class="menu-boton">
+          <i class="fa-solid fa-user"></i>
+          <span>Iniciar Sesión</span>
         </a>
 
-        <nav class="menu">
+        <a href="#" class="menu-boton">
+          <i class="fa-solid fa-star"></i>
+          <span>Puntos</span>
+        </a>
 
-            <a href="#" class="menu-boton">
-                <i class="fa-solid fa-user"></i>
-                <span>Iniciar Sesión</span>
-            </a>
+        <a href="#servicios" class="menu-boton">
+          <i class="fa-solid fa-dog"></i>
+          <span>Servicios</span>
+        </a>
 
-            <a href="#" class="menu-boton">
-                <i class="fa-solid fa-star"></i>
-                <span>Puntos</span>
-            </a>
+        <a href="#" class="menu-boton">
+          <i class="fa-solid fa-box"></i>
+          <span>Packs</span>
+        </a>
 
-            <a href="#servicios" class="menu-boton">
-                <i class="fa-solid fa-wrench"></i>
-                <span>Servicios</span>
-            </a>
-
-            <a href="#" class="menu-boton">
-                <i class="fa-solid fa-box"></i>
-                <span>Packs</span>
-            </a>
-
-            <button class="idioma" aria-label="Cambiar idioma">
-                <i class="fa-solid fa-language"></i>
-            </button>
-
-        </nav>
-
+        <button class="idioma" aria-label="Cambiar idioma">
+          <i class="fa-solid fa-language"></i>
+        </button>
+      </nav>
     </header>
 
-
     <main>
+      <!-- HERO Y RESERVA -->
+      <section class="hero">
+        <div class="contenedor">
+          <form class="reserva" action="#" method="post">
+            <h2>¡Reserva su próxima estancia!</h2>
 
-        <!-- HERO Y RESERVA -->
-        <section class="hero">
+            <div class="fechas">
+              <div class="campo">
+                <label for="inicio">Inicio:</label>
+                <input type="date" id="inicio" name="inicio" />
+              </div>
 
-            <div class="contenedor">
-
-                <form class="reserva" action="#" method="post">
-
-                    <h2>¡Reserva su próxima estancia!</h2>
-
-                    <div class="fechas">
-
-                        <div class="campo">
-                            <label for="inicio">Inicio:</label>
-                            <input type="date" id="inicio" name="inicio">
-                        </div>
-
-                        <div class="campo">
-                            <label for="fin">Fin:</label>
-                            <input type="date" id="fin" name="fin">
-                        </div>
-
-                    </div>
-
-                    <div class="campo">
-                        <label for="mascotas">Número de mascotas:</label>
-
-                        <select id="mascotas" name="mascotas">
-                            <option value="" selected disabled></option>
-                            <option value="1">1</option>
-                            <option value="2">2</option>
-                            <option value="3">3</option>
-                            <option value="4">4 o más</option>
-                        </select>
-                    </div>
-
-                    <fieldset class="campo paquetes">
-
-                        <legend>Elige tu paquete:</legend>
-
-                        <div class="paquetes-opciones">
-
-                            <input type="radio" id="basico" name="paquete" value="basico">
-                            <label for="basico">Básico</label>
-
-                            <input type="radio" id="medio" name="paquete" value="medio">
-                            <label for="medio">Medio</label>
-
-                            <input type="radio" id="premium" name="paquete" value="premium" checked>
-                            <label for="premium">Premium</label>
-
-                        </div>
-
-                    </fieldset>
-
-                    <button type="submit" class="boton-reservar">RESERVAR</button>
-
-                </form>
-
+              <div class="campo">
+                <label for="fin">Fin:</label>
+                <input type="date" id="fin" name="fin" />
+              </div>
             </div>
 
-        </section>
+            <div class="campo">
+              <label for="mascotas">Número de mascotas:</label>
 
-
-        <!-- SERVICIOS -->
-        <section class="contenedor servicios" id="servicios">
-
-            <h2 class="titulo-seccion titulo-servicios">Nuestros servicios</h2>
-
-            <div class="servicios-carrusel">
-
-                <button class="flecha" aria-label="Anterior">
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
-
-                <!-- VENTANA DEL CARRUSEL -->
-                <div class="tarjetas-ventana">
-
-                    <!-- CONTENEDOR DE TARJETAS -->
-                    <div class="tarjetas">
-
-                        <article class="tarjeta">
-
-                            <h3>Baño</h3>
-
-                            <img src="img/bano.png" alt="Perro recibiendo un baño con espuma">
-
-                            <p>
-                                Baños relajantes con champús suaves e hipoalergénicos adaptados
-                                al pelaje de tu mascota.
-                            </p>
-
-                        </article>
-
-                        <article class="tarjeta">
-
-                            <h3>Peluquería</h3>
-
-                            <img src="img/peluqueria.png" alt="Caniche en la peluquería">
-
-                            <p>
-                                Corte, cepillado e higiene profesional para que tu compañero
-                                vuelva limpio, cómodo y feliz.
-                            </p>
-
-                        </article>
-
-                        <article class="tarjeta">
-
-                            <h3>Paseos</h3>
-
-                            <img src="img/paseos.png" alt="Perro paseando con su cuidador">
-
-                            <p>
-                                Salidas diarias al aire libre en zonas seguras, adaptadas al
-                                ritmo y energía de cada mascota.
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-                <button class="flecha" aria-label="Siguiente">
-                    <i class="fa-solid fa-chevron-right"></i>
-                </button>
-
+              <select id="mascotas" name="mascotas">
+                <option value="" selected disabled></option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4 o más</option>
+              </select>
             </div>
 
-        </section>
+            <fieldset class="campo paquetes">
+              <legend>Elige tu paquete:</legend>
 
+              <div class="paquetes-opciones">
+                <input type="radio" id="basico" name="paquete" value="basico" />
+                <label for="basico">Básico</label>
 
-        <!-- POR QUÉ ELEGIRNOS -->
-        <section class="contenedor elegirnos">
+                <input type="radio" id="medio" name="paquete" value="medio" />
+                <label for="medio">Medio</label>
 
-            <h2 class="titulo-seccion">¿Por qué elegirnos?</h2>
+                <input
+                  type="radio"
+                  id="premium"
+                  name="paquete"
+                  value="premium"
+                  checked
+                />
+                <label for="premium">Premium</label>
+              </div>
+            </fieldset>
 
-            <ul class="ventajas">
+            <button type="submit" class="boton-reservar">RESERVAR</button>
+          </form>
+        </div>
+      </section>
 
-                <li class="ventaja">
+      <!-- SERVICIOS -->
+      <section class="contenedor servicios" id="servicios">
+        <h2 class="titulo-seccion titulo-servicios">Nuestros servicios</h2>
 
-                    <span class="ventaja-icono">
-                        <i class="fa-solid fa-hand-holding-heart"></i>
-                    </span>
+        <div class="servicios-carrusel">
+          <button class="flecha" aria-label="Anterior">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
 
-                    <div>
-                        <h3>Trato cercano y familiar</h3>
+          <!-- VENTANA DEL CARRUSEL -->
+          <div class="tarjetas-ventana">
+            <!-- CONTENEDOR DE TARJETAS -->
+            <div class="tarjetas">
+              <article class="tarjeta">
+                <h3>Baño</h3>
 
-                        <p>
-                            Cuidamos a cada mascota con cariño, paciencia y atención
-                            personalizada durante toda su estancia.
-                        </p>
-                    </div>
+                <img
+                  src="img/bano.png"
+                  alt="Perro recibiendo un baño con espuma"
+                />
 
-                </li>
+                <p>
+                  Baños relajantes con champús suaves e hipoalergénicos
+                  adaptados al pelaje de tu mascota.
+                </p>
+              </article>
 
-                <li class="ventaja">
+              <article class="tarjeta">
+                <h3>Peluquería</h3>
 
-                    <span class="ventaja-icono">
-                        <i class="fa-solid fa-paw"></i>
-                    </span>
+                <img src="img/peluqueria.png" alt="Caniche en la peluquería" />
 
-                    <div>
-                        <h3>Instalaciones seguras</h3>
+                <p>
+                  Corte, cepillado e higiene profesional para que tu compañero
+                  vuelva limpio, cómodo y feliz.
+                </p>
+              </article>
 
-                        <p>
-                            Espacios amplios, limpios y vigilados para que jueguen y
-                            descansen con total tranquilidad.
-                        </p>
-                    </div>
+              <article class="tarjeta">
+                <h3>Paseos</h3>
 
-                </li>
+                <img
+                  src="img/paseos.png"
+                  alt="Perro paseando con su cuidador"
+                />
 
-                <li class="ventaja">
-
-                    <span class="ventaja-icono">
-                        <i class="fa-regular fa-circle-question"></i>
-                    </span>
-
-                    <div>
-                        <h3>Atención y seguimiento</h3>
-
-                        <p>
-                            Resolvemos tus dudas en todo momento y te mantenemos al día
-                            sobre cómo se encuentra tu mascota.
-                        </p>
-                    </div>
-
-                </li>
-
-            </ul>
-
-        </section>
-
-
-        <!-- PREGUNTAS FRECUENTES -->
-        <section class="contenedor faq">
-
-            <div class="faq-texto">
-
-                <h2 class="titulo-seccion">Preguntas frecuentes</h2>
-
-                <article class="pregunta">
-
-                    <h3>¿Qué debo traer el día de entrada?</h3>
-
-                    <p>
-                        Solo necesitas traer su cartilla de vacunación al día y su comida
-                        habitual para mantener su rutina. Nosotros nos encargamos de las
-                        camas, los comederos, los juguetes y todo lo necesario para que se
-                        sienta como en casa.
-                    </p>
-
-                </article>
-
-                <article class="pregunta">
-
-                    <h3>¿Cómo sé cómo está mi mascota durante la estancia?</h3>
-
-                    <p>
-                        Nuestro equipo realiza un seguimiento diario de su alimentación,
-                        paseos y descanso. Además, si lo deseas, podemos enviarte fotos y
-                        actualizaciones para que disfrutes de tu viaje con total
-                        tranquilidad.
-                    </p>
-
-                </article>
-
+                <p>
+                  Salidas diarias al aire libre en zonas seguras, adaptadas al
+                  ritmo y energía de cada mascota.
+                </p>
+              </article>
             </div>
+          </div>
 
-            <img class="faq-imagen" src="img/cachorros.png" alt="Cachorro de labrador y gatito sentados en la hierba">
+          <button class="flecha" aria-label="Siguiente">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </section>
 
-        </section>
+      <!-- POR QUÉ ELEGIRNOS -->
+      <section class="contenedor elegirnos">
+        <h2 class="titulo-seccion">¿Por qué elegirnos?</h2>
 
+        <ul class="ventajas">
+          <li class="ventaja">
+            <span class="ventaja-icono">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </span>
+
+            <div>
+              <h3>Trato cercano y familiar</h3>
+
+              <p>
+                Cuidamos a cada mascota con cariño, paciencia y atención
+                personalizada durante toda su estancia.
+              </p>
+            </div>
+          </li>
+
+          <li class="ventaja">
+            <span class="ventaja-icono">
+              <i class="fa-solid fa-paw"></i>
+            </span>
+
+            <div>
+              <h3>Instalaciones seguras</h3>
+
+              <p>
+                Espacios amplios, limpios y vigilados para que jueguen y
+                descansen con total tranquilidad.
+              </p>
+            </div>
+          </li>
+
+          <li class="ventaja">
+            <span class="ventaja-icono">
+              <i class="fa-regular fa-circle-question"></i>
+            </span>
+
+            <div>
+              <h3>Atención y seguimiento</h3>
+
+              <p>
+                Resolvemos tus dudas en todo momento y te mantenemos al día
+                sobre cómo se encuentra tu mascota.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- PREGUNTAS FRECUENTES -->
+      <section class="contenedor faq">
+        <div class="faq-texto">
+          <h2 class="titulo-seccion">Preguntas frecuentes</h2>
+
+          <article class="pregunta">
+            <h3>¿Qué debo traer el día de entrada?</h3>
+
+            <p>
+              Solo necesitas traer su cartilla de vacunación al día y su comida
+              habitual para mantener su rutina. Nosotros nos encargamos de las
+              camas, los comederos, los juguetes y todo lo necesario para que se
+              sienta como en casa.
+            </p>
+          </article>
+
+          <article class="pregunta">
+            <h3>¿Cómo sé cómo está mi mascota durante la estancia?</h3>
+
+            <p>
+              Nuestro equipo realiza un seguimiento diario de su alimentación,
+              paseos y descanso. Además, si lo deseas, podemos enviarte fotos y
+              actualizaciones para que disfrutes de tu viaje con total
+              tranquilidad.
+            </p>
+          </article>
+        </div>
+
+        <img
+          class="faq-imagen"
+          src="img/cachorros.png"
+          alt="Cachorro de labrador y gatito sentados en la hierba"
+        />
+      </section>
     </main>
-
 
     <!-- PIE DE PÁGINA -->
     <footer class="pie">
+      <div class="pie-columna">
+        <h4>Más información</h4>
 
-        <div class="pie-columna">
+        <a href="#servicios">Servicios</a>
+        <a href="#">Paquetes</a>
+        <a href="#">Preguntas Frecuentes</a>
+      </div>
 
-            <h4>Más información</h4>
+      <div class="pie-columna">
+        <h4>Sobre nosotros</h4>
 
-            <a href="#servicios">Servicios</a>
-            <a href="#">Paquetes</a>
-            <a href="#">Preguntas Frecuentes</a>
+        <p>
+          Cuidamos de tu mascota como si fuera parte<br />
+          de nuestra familia
+        </p>
+      </div>
 
-        </div>
+      <div class="pie-columna">
+        <h4>Contáctanos</h4>
 
-        <div class="pie-columna">
+        <a href="mailto:contacto@patasysuenos.com">contacto@patasysuenos.com</a>
+        <a href="tel:+34928000000">+34 928 00 00 00</a>
+      </div>
 
-            <h4>Sobre nosotros</h4>
+      <div class="pie-columna redes">
+        <h4>Síguenos</h4>
 
-            <p>
-                Cuidamos de tu mascota como si fuera parte<br>
-                de nuestra familia
-            </p>
-
-        </div>
-
-        <div class="pie-columna">
-
-            <h4>Contáctanos</h4>
-
-            <a href="mailto:contacto@patasysuenos.com">contacto@patasysuenos.com</a>
-            <a href="tel:+34928000000">+34 928 00 00 00</a>
-
-        </div>
-
-        <div class="pie-columna redes">
-
-            <h4>Síguenos</h4>
-
-            <a href="#"><i class="fa-brands fa-tiktok"></i> TikTok</a>
-            <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
-            <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
-
-        </div>
-
+        <a href="#"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+        <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
+        <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+      </div>
     </footer>
-
-</body>
+  </body>
 </html>
