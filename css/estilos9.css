@@ -1,3 +1,4 @@
+
 /* ===== VARIABLES ===== */
 :root {
     --marron: #5b3a22;
@@ -50,6 +51,7 @@ a {
     margin-bottom: 30px;
 }
 
+
 /* ===== CABECERA ===== */
 .cabecera {
     position: sticky;
@@ -100,12 +102,14 @@ a {
 .menu-boton {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 6px;
     padding: 4px 16px;
     border-radius: 20px;
     background-color: var(--marron);
     color: var(--blanco);
     font-size: 0.8rem;
+    white-space: nowrap;
 }
 
 .menu-boton:hover {
@@ -121,12 +125,12 @@ a {
     cursor: pointer;
 }
 
+
 /* ===== HERO ===== */
 .hero {
     position: relative;
     padding: 40px 0;
     min-height: 560px;
-    /* La imagen se funde con el crema de abajo */
     background:
         linear-gradient(to bottom, transparent 55%, var(--crema) 90%),
         url("../img/principal.png") center / cover no-repeat,
@@ -139,6 +143,7 @@ a {
 .titulo-servicios {
     margin: 0 0 25px;
 }
+
 
 /* ===== FORMULARIO DE RESERVA ===== */
 .reserva {
@@ -185,7 +190,8 @@ a {
     background-color: var(--blanco);
 }
 
-/* Paquetes: radios ocultos y labels como botones */
+
+/* ===== PAQUETES ===== */
 .paquetes-opciones {
     display: flex;
     gap: 10px;
@@ -205,7 +211,7 @@ a {
     cursor: pointer;
 }
 
-.paquetes-opciones input:checked+label {
+.paquetes-opciones input:checked + label {
     background-color: var(--amarillo);
     font-weight: 600;
 }
@@ -227,6 +233,7 @@ a {
     background-color: var(--marron-oscuro);
 }
 
+
 /* ===== SERVICIOS ===== */
 .servicios {
     padding-top: 20px;
@@ -237,24 +244,43 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 30px;
+    gap: 20px;
 }
 
+/* Flechas del carrusel */
 .flecha {
     border: none;
     background: none;
     font-size: 1.6rem;
     color: #555;
     cursor: pointer;
+    flex-shrink: 0;
+    padding: 8px;
 }
 
+.flecha:hover {
+    color: var(--marron);
+}
+
+/* Ventana que muestra únicamente las tarjetas visibles */
+.tarjetas-ventana {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+/* Contenedor de todas las tarjetas */
 .tarjetas {
     display: flex;
-    gap: 60px;
+    gap: 30px;
+    position: relative;
+    transition: transform 0.4s ease;
 }
 
+/* Cada tarjeta ocupa un tercio del espacio disponible */
 .tarjeta {
-    width: 260px;
+    flex: 0 0 calc((100% - 60px) / 3);
+    min-width: 0;
     padding: 18px 22px;
     border-radius: 12px;
     background-color: var(--beige);
@@ -279,6 +305,7 @@ a {
 .tarjeta p {
     font-size: 0.75rem;
 }
+
 
 /* ===== POR QUÉ ELEGIRNOS ===== */
 .elegirnos {
@@ -318,6 +345,7 @@ a {
     font-size: 0.85rem;
 }
 
+
 /* ===== PREGUNTAS FRECUENTES ===== */
 .faq {
     display: flex;
@@ -355,6 +383,7 @@ a {
     border-radius: 12px;
     background-color: #6b7f3a;
 }
+
 
 /* ===== PIE ===== */
 .pie {
@@ -395,8 +424,44 @@ a {
     width: 14px;
 }
 
-/* ===== RESPONSIVE BÁSICO ===== */
-@media (max-width: 900px) {
+
+/* ===== RESPONSIVE: DOS TARJETAS ===== */
+@media (max-width: 1000px) {
+
+    .contenedor {
+        padding: 0 25px;
+    }
+
+    /* Ocultar los textos de los botones */
+    .menu-boton span {
+        display: none;
+    }
+
+    /* Centrar los iconos dentro de los botones */
+    .menu-boton {
+        justify-content: center;
+        padding: 8px 12px;
+        min-width: 40px;
+    }
+
+    /* Cada tarjeta ocupa la mitad del carrusel */
+    .tarjeta {
+        flex-basis: calc((100% - 30px) / 2);
+    }
+
+    .cabecera {
+        gap: 15px;
+    }
+
+    .menu {
+        gap: 10px;
+    }
+
+}
+
+
+/* ===== RESPONSIVE: UNA TARJETA ===== */
+@media (max-width: 700px) {
 
     .cabecera,
     .faq,
@@ -422,12 +487,27 @@ a {
         margin: 0 auto;
     }
 
+    .servicios-carrusel {
+        gap: 8px;
+    }
+
+    /* Cada tarjeta ocupa todo el ancho de la ventana */
+    .tarjeta {
+        flex-basis: 100%;
+    }
+
+    /* Se elimina el espacio entre tarjetas */
     .tarjetas {
-        flex-direction: column;
-        gap: 25px;
+        gap: 0;
     }
 
     .flecha {
-        display: none;
+        font-size: 1.3rem;
+        padding: 5px;
     }
+
+    .contenedor {
+        padding: 0 15px;
+    }
+
 }
